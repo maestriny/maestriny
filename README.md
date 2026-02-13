@@ -24,7 +24,6 @@
   <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="40" alt="Tailwind CSS" />
   <img width="12" />
 </div>
-<br>
 <div align="left">
   <img src="https://skillicons.dev/icons?i=html" height="40" alt="HTML5" />
   <img width="12" />
